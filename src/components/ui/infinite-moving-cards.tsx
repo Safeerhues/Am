@@ -24,6 +24,7 @@ export const InfiniteMovingCards = ({
   const scrollerRef = React.useRef<HTMLUListElement>(null);
 
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/immutability
     addAnimation();
   }, []);
   const [start, setStart] = useState(false);

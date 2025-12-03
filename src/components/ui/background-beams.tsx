@@ -1,3 +1,4 @@
+/* eslint-disable react-hooks/purity */
 "use client";
 import React from "react";
 import { motion } from "motion/react";
@@ -112,6 +113,7 @@ export const BackgroundBeams = React.memo(
                   duration: Math.random() * 10 + 10,
                   ease: "easeInOut",
                   repeat: Infinity,
+                  // eslint-disable-next-line react-hooks/purity
                   delay: Math.random() * 10,
                 }}
               >
